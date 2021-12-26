@@ -1,5 +1,3 @@
-## Camel Playground
-
 This project contains several files to test Camel components.   
 
 Components can be enabled/disabled through `application.yml` file.
